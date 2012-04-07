@@ -28,8 +28,8 @@ The none, off and false all configure an unsupported terminal type.
 
 In addition to the system property you can configure the factory programmatically calling:
 
-  jline.TerminalFactory.configure(String type)
+    jline.TerminalFactory.configure(String type)
 
 New terminal _types_, internally referred to as _flavors_ can also be managed with:
 
-  jline.TerminalFactory.registerFlavor(Flavor flavor, Class<? extends Terminal> type)
+    jline.TerminalFactory.registerFlavor(Flavor flavor, Class<? extends Terminal> type)
