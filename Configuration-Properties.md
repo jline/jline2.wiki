@@ -1,5 +1,6 @@
 There are a handful of properties which control JLine behavior.  Properties can be be configured via standard _system properties_ or from the JLine configuration file.
 
+* jline.configuration
 * [jline.terminal](Terminal Factory Configuration)
 * jline.shutdownhook
 * jline.nobell
