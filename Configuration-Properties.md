@@ -5,6 +5,7 @@ There are a handful of properties which control JLine behavior.  Properties can 
 * jline.nobell
 * jline.esc.timeout
 * jline.inputrc
+* jline.completion.threshold
 
 ### Windows Specific
 
