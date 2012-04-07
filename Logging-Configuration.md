@@ -2,7 +2,7 @@ JLine does not depend on any existing logging framework, instead it uses the sim
 
 The default behavior is to send log messages to System.err (by default only WARN and ERROR messages are enabled).  The stream can be changed programmatically with:
 
-   jline.internal.Log.setOutput(final PrintStream out)
+    jline.internal.Log.setOutput(final PrintStream out)
 
 To enable DEBUG messages configure the system property:
 
