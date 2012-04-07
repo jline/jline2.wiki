@@ -10,7 +10,7 @@ Available terminal types:
 
 By default the type will be determined automatically, however this doesn't always pick the right implementation.  To configure the terminal type set the system property:
 
-  jline.terminal=_type_
+    jline.terminal=_type_
 
 Where _type_ is one of:
 
