@@ -4,8 +4,8 @@ JLine 2 uses a factory to create new terminals.  The behavior of this factory is
 
 Available terminal types:
 
-* ANSI Unix
-* ANSI Windows
+* Unix (optional ANSI support)
+* ANSI Windows (optional ANSI support)
 * Unsupported
 
 By default the type will be determined automatically, however this doesn't always pick the right implementation.  To configure the terminal type set the property:
