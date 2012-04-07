@@ -8,7 +8,7 @@ Available terminal types:
 * ANSI Windows
 * Unsupported
 
-By default the type will be determined automatically, however this doesn't always pick the right implementation.  To configure the terminal type set the system property:
+By default the type will be determined automatically, however this doesn't always pick the right implementation.  To configure the terminal type set the property:
 
     jline.terminal=_type_
 
