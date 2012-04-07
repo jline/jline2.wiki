@@ -12,7 +12,7 @@ By default the type will be determined automatically, however this doesn't alway
 
     jline.terminal=_type_
 
-Where _type_ is one of:
+Where _type_ is one of (ignoring case, except for implementation):
 
 * auto
 * unix
