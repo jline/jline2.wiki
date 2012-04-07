@@ -1,4 +1,4 @@
-JLine 2 supports a few property to control how terminals are created.
+JLine 2 uses a factory to create new terminals.  The behavior of this factory is configurable.
 
 ### Basic
 
