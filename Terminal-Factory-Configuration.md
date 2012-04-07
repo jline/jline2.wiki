@@ -22,7 +22,7 @@ Where _type_ is one of (ignoring case, except for implementation):
 * false
 * _class implementing jline.Terminal_
 
-The none, off and false all configure an unsupported terminal type.
+The `none`, `off` and `false` values all configure an unsupported terminal type.
 
 ### Advanced 
 
