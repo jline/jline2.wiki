@@ -16,10 +16,8 @@ Where _type_ is one of (ignoring case, except for implementation):
 
 * auto
 * unix
-* win
-* none
-* off
-* false
+* win | windows
+* none | off | false
 * _class implementing jline.Terminal_
 
 The `none`, `off` and `false` values all configure an unsupported terminal type.
