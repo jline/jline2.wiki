@@ -10,7 +10,7 @@ Next, the file **$HOME/.inputrc** is read. The format and definition of this fil
 
 or
 
-> set editing mode vi
+> set editing-mode vi
 
 However, JLine does attempt honor as many of the settings in your **.inputrc** file as possible, including conditional settings (for example, binding a specific key only if being run withing a specific program).
 
