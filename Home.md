@@ -20,5 +20,5 @@ JLine sports the following major features:
 JLine is distributed under the [BSD](http://www.opensource.org/licenses/bsd-license.php) license, meaning that you are completely free to redistribute, modify, or sell it with almost no restrictions. For more information on the BSD license, see [http://www.opensource.org/licenses/bsd-license.php]. 
 
 ## Topics
-* [Using JLine](Using-JLine)
+* [Using JLine](http://github.com/jline/jline2/wiki/Using-JLine)
 * Developing with JLine
