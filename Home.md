@@ -2,7 +2,7 @@
 
 Jline is a java library for handling console input and editing, similar to [GNU Readline](www.gnu.org/s/readline/) or the BSD licensed [Editline](http://www.thrysoee.dk/editline/) libraries.  Like these libraries, JLine provides emacs and vi editing modes, however it is written entirely in pure Java and is thus portable to a wide variety of platforms without having to worry about carrying around platform specific code, which is required by almost all other java line editing tools.
 
-JLine 2.x is an evolution of [JLine](https://github.com/jline/jline) which was previously maintained at [SourceForge](http://jline.sourceforge.net/).
+JLine 2.x is an evolution of [JLine 1.x](https://github.com/jline/jline) which was previously maintained at [SourceForge](http://jline.sourceforge.net/).
 
 ## Features
 
