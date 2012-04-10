@@ -13,7 +13,7 @@ JLine sports the following major features:
 * **Completion** - JLine provides a pluggable mechanism for implementing command line tab completion (of course completion can be bound to any key you wish).
 * **Custom Key bindings** - Keys may be arbitrarily remapped to perform a specific action, and JLine attempts to honor any mapping that is set in your existing readline **.inputrc** file.
 * **Character Masking** - Input may be gathered from the user without any visual feedback. This is useful for prompting for passwords.
-* **99.9% Java** - The vast portion of JLine is all Java, using only some small bit of native code (provided by the (Jansi project)[http://jansi.fusesource.org/] to provide support for Windows.
+* **99.9% Java** - The vast portion of JLine is all Java, using only some small bit of native code, provided by the [Jansi project](http://jansi.fusesource.org/), to provide support for Windows.
 
 ## License
 
