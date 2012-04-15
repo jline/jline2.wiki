@@ -11,3 +11,5 @@ To enable DEBUG messages configure the property:
 To enable TRACE messages configure the property:
 
     jline.internal.Log.trace=true
+
+Since 2.7 `TRACE` implies `DEBUG`.
