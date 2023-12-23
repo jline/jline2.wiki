@@ -1,0 +1,1 @@
+jline.TerminalFactory.registerFlavor(Flavor flavor, Class<? extends Terminal> type)
